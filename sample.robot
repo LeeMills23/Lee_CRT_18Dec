@@ -1,2 +1,2 @@
 *** Test Cases ***
-Test case for account
+Test case for contact
